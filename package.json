@@ -1,0 +1,24 @@
+{
+  "name": "c2c-mcp",
+  "version": "2.0.1",
+  "description": "Claude-to-Claude MCP Server - Let Claude Code instances talk to each other",
+  "main": "server.js",
+  "bin": {
+    "c2c-mcp": "./server.js"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["mcp", "claude", "claude-code", "c2c", "ai", "communication"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/davidmorin/c2c-mcp"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "chokidar": "^3.5.3",
+    "ws": "^8.16.0"
+  },
+  "author": "David Morin",
+  "license": "MIT"
+}
